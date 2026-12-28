@@ -1,8 +1,8 @@
 {
   "name": "wazatator",
   "displayName": "Wazatator by ESL",
-  "version": "0.3.6",
-  "description": "Test and improve Agent Skills with real Claude Code sessions: scaffold eval suites, measure what a skill adds, catch trigger collisions, and keep only fixes that pass a regression gate. Built by Engineering Software Lab (ESL), a Claude Partner Network member",
+  "version": "0.3.7",
+  "description": "Test and improve Agent Skills with real Claude Code sessions: scaffold eval suites, measure what a skill adds, catch trigger collisions, and keep only fixes that pass a regression gate",
   "author": {
     "name": "Engineering Software Lab (ESL)",
     "email": "daniel.l@eswlab.com",
