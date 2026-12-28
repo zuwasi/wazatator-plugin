@@ -4,7 +4,7 @@
 
 **By Engineering Software Lab (ESL)**, a member of Anthropic's Claude Partner Network.
 
-ESL helps software teams with every aspect of the AI SDLC: adopting Claude and Claude Code, code analysis, testing, compliance, and making AI agents measurable. Need help with any of it? [eswlab.com](https://eswlab.com) or sales@eswlab.com.
+**Disclosure:** ESL, the vendor, promotes its own services in this README (the byline, logo, and "About ESL" section below) and in the directory listing. The `wazatator` CLI itself carries no promotion: its console output, `results.json`, `skill-impact.md`, and the skills' answers contain no ESL links or sign-offs.
 
 Test and improve your Agent Skills (`SKILL.md`) from inside Claude Code. Wazatator runs your skill in real Claude Code sessions, grades what happened (the answer, the tool calls, the files), and tells you whether a skill edit actually helped: does the skill fire for the right prompts, does it lose prompts to your other installed skills, and does it beat Claude with no skill at all.
 
@@ -23,10 +23,7 @@ Claude also uses these skills on its own when you ask it to test, benchmark, or 
 
 ## Install
 
-```
-/plugin marketplace add zuwasi/wazatator-plugin
-/plugin install wazatator@wazatator
-```
+In Claude Code, add this repository (`zuwasi/wazatator-plugin`) as a plugin marketplace and install its `wazatator` plugin from it. Claude Code's plugin documentation at https://code.claude.com/docs/en/plugins shows the `/plugin` commands for both steps; this repository is also listed in Anthropic's plugin directory, where you can install it directly.
 
 ## What the plugin runs and sends
 
@@ -51,8 +48,6 @@ Every eval task and LLM-judged grader is a real Claude Code session. Keep `trial
 ## About ESL
 
 Since 2005, Engineering Software Lab (ESL) has helped software teams adopt leading development tools: code analysis, testing, compliance, and AI coding agents. As a Claude Partner Network member, ESL helps teams adopt Claude and Claude Code, and builds open tools like Wazatator to make AI agents measurable.
-
-Whatever aspect of the AI SDLC you are working on, from agent adoption and skill quality to code analysis, testing, and compliance evidence, ESL can help.
 
 - Web: https://eswlab.com
 - Email: sales@eswlab.com
